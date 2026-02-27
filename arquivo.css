@@ -1,0 +1,22 @@
+p {
+    color: red;
+    font-size: 18pts
+}
+
+.teste1 {
+    color:pink;
+font-size: 17pt;
+}
+.teste2 {
+    color: green;
+    font-size: 17pt;
+}
+.teste3 {
+    color:blueviolet;
+    font-size: 17pt;
+}
+a:hover{
+    color: red;
+}
+
+
